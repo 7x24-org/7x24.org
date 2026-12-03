@@ -2,7 +2,7 @@
 
 7x24.org hosts privacy policies, terms of service, and other agreements for apps. The site is public. Anyone may add or update a document by opening a pull request.
 
-The live site is [https://7x24.org](https://7x24.org).
+The live site is [https://www.7x24.org](https://www.7x24.org).
 
 The source repository is [https://github.com/7x24-org/7x24.org](https://github.com/7x24-org/7x24.org).
 
@@ -12,8 +12,8 @@ Each app has one folder at the root of the repository. Put agreement files direc
 
 Name the folder with lowercase letters, numbers, and hyphens, for example `my-app`.
 
-- `my-app/privacy-policy.md` is published at [https://7x24.org/my-app/privacy-policy/](https://7x24.org/my-app/privacy-policy/)
-- `my-app/terms-of-service.md` is published at [https://7x24.org/my-app/terms-of-service/](https://7x24.org/my-app/terms-of-service/)
+- `my-app/privacy-policy.md` is published at [https://www.7x24.org/my-app/privacy-policy/](https://www.7x24.org/my-app/privacy-policy/)
+- `my-app/terms-of-service.md` is published at [https://www.7x24.org/my-app/terms-of-service/](https://www.7x24.org/my-app/terms-of-service/)
 
 Add another agreement in the same folder when the app needs it, such as `eula.md` or `cookie-policy.md`. Public addresses leave off `.md`.
 

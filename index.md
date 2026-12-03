@@ -9,7 +9,7 @@ The source repository is [https://github.com/7x24-org/7x24.org](https://github.c
 
 ## Repository
 
-- Site: [https://7x24.org](https://7x24.org)
+- Site: [https://www.7x24.org](https://www.7x24.org)
 - Repository: [https://github.com/7x24-org/7x24.org](https://github.com/7x24-org/7x24.org)
 
 ## How addresses work
@@ -18,8 +18,8 @@ Each app has one folder at the root of the repository. Put agreement files direc
 
 Name the folder with lowercase letters, numbers, and hyphens, for example `my-app`.
 
-- `my-app/privacy-policy.md` is published at [https://7x24.org/my-app/privacy-policy/](https://7x24.org/my-app/privacy-policy/)
-- `my-app/terms-of-service.md` is published at [https://7x24.org/my-app/terms-of-service/](https://7x24.org/my-app/terms-of-service/)
+- `my-app/privacy-policy.md` is published at [https://www.7x24.org/my-app/privacy-policy/](https://www.7x24.org/my-app/privacy-policy/)
+- `my-app/terms-of-service.md` is published at [https://www.7x24.org/my-app/terms-of-service/](https://www.7x24.org/my-app/terms-of-service/)
 
 Add another agreement in the same folder when the app needs it, such as `eula.md` or `cookie-policy.md`. Public addresses leave off `.md`.
 
@@ -43,4 +43,4 @@ More detail is in [CONTRIBUTING.md](https://github.com/7x24-org/7x24.org/blob/ma
 
 ## Submission rules
 
-Anyone may submit. Sending a pull request means you have the right to publish the text and you allow it to be hosted at 7x24.org. Write the documents in English. Agreement text stays the submitter's document. This repository does not grant a software license over those documents.
+Anyone may submit. Sending a pull request means you have the right to publish the text and you allow it to be hosted at www.7x24.org. Write the documents in English. Agreement text stays the submitter's document. This repository does not grant a software license over those documents.
