@@ -1,6 +1,8 @@
 ---
-layout: page
+layout: document
 title: Support
+app: Pic2Doc
+summary: Turns a photo into an editable document on your device.
 ---
 
 Pic2Doc turns a photo into an editable document on your iPhone or iPad. Recognition and AI formatting run on the device. Your library stays on the device unless you turn on iCloud sync.
@@ -42,5 +44,5 @@ Delete a document inside the app to remove that document. **Erase all data** in 
 
 ## Policies
 
-- [Privacy Policy](https://www.7x24.org/pic2doc/privacy-policy/)
-- [Terms of Service](https://www.7x24.org/pic2doc/terms-of-service/)
+- [Privacy Policy](../privacy-policy/)
+- [Terms of Service](../terms-of-service/)

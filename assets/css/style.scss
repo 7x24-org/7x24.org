@@ -64,10 +64,28 @@ body {
   animation: rise 0.55s ease both;
 }
 
-.site-header {
+.site-header,
+.doc-header {
   margin-bottom: 2.25rem;
   padding-bottom: 1.25rem;
   border-bottom: 1.5px solid var(--ink);
+}
+
+.app-name {
+  margin: 0;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: clamp(2rem, 6vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.app-summary {
+  margin: 0.7rem 0 0;
+  max-width: 32rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.45;
 }
 
 .brand {

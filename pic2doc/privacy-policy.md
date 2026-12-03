@@ -1,6 +1,8 @@
 ---
-layout: page
+layout: document
 title: Privacy Policy
+app: Pic2Doc
+summary: Turns a photo into an editable document on your device.
 ---
 
 **Effective date:** December 3, 2026
@@ -118,4 +120,4 @@ We may update this policy. The effective date at the top will change, and the cu
 
 Email [contactfulltime7x24@gmail.com](mailto:contactfulltime7x24@gmail.com).
 
-Support: [https://www.7x24.org/pic2doc/support/](https://www.7x24.org/pic2doc/support/)
+Support: [Pic2Doc Support](../support/)
