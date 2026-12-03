@@ -81,7 +81,7 @@ We may update these terms by publishing a new version at this address and changi
 
 ## Contact
 
-Email [helpme_o@163.com](mailto:helpme_o@163.com).
+Email [contactfulltime7x24@gmail.com](mailto:contactfulltime7x24@gmail.com).
 
 Privacy policy: [https://www.7x24.org/pic2doc/privacy-policy/](https://www.7x24.org/pic2doc/privacy-policy/)
 

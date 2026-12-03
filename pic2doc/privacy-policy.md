@@ -9,7 +9,7 @@ This policy describes how the Pic2Doc iOS app handles information. Pic2Doc turns
 
 ## Who we are
 
-Pic2Doc is published by its developer. For privacy questions, email [helpme_o@163.com](mailto:helpme_o@163.com).
+Pic2Doc is published by its developer. For privacy questions, email [contactfulltime7x24@gmail.com](mailto:contactfulltime7x24@gmail.com).
 
 ## Summary
 
@@ -116,6 +116,6 @@ We may update this policy. The effective date at the top will change, and the cu
 
 ## Contact
 
-Email [helpme_o@163.com](mailto:helpme_o@163.com).
+Email [contactfulltime7x24@gmail.com](mailto:contactfulltime7x24@gmail.com).
 
 Support: [https://www.7x24.org/pic2doc/support/](https://www.7x24.org/pic2doc/support/)

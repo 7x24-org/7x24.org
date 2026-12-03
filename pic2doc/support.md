@@ -7,7 +7,7 @@ Pic2Doc turns a photo into an editable document on your iPhone or iPad. Recognit
 
 ## Contact
 
-Email [helpme_o@163.com](mailto:helpme_o@163.com). Include the device model, iOS version, and what you expected to happen.
+Email [contactfulltime7x24@gmail.com](mailto:contactfulltime7x24@gmail.com). Include the device model, iOS version, and what you expected to happen.
 
 ## Capture
 
