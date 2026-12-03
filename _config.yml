@@ -1,0 +1,16 @@
+title: 7x24.org
+description: Privacy policies and service agreements for apps
+url: https://7x24.org
+lang: en-US
+theme: jekyll-theme-cayman
+permalink: pretty
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - vendor

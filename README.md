@@ -1,0 +1,36 @@
+# 7x24.org
+
+7x24.org hosts privacy policies, terms of service, and other agreements for apps. The site is public. Anyone may add or update a document by opening a pull request.
+
+The live site is [https://7x24.org](https://7x24.org).
+
+The source repository is [https://github.com/7x24-org/7x24.org](https://github.com/7x24-org/7x24.org).
+
+## How addresses work
+
+Each app has one folder at the root of the repository. Put agreement files directly in that folder. Open an agreement with its full address.
+
+Name the folder with lowercase letters, numbers, and hyphens, for example `my-app`.
+
+- `my-app/privacy-policy.md` is published at [https://7x24.org/my-app/privacy-policy/](https://7x24.org/my-app/privacy-policy/)
+- `my-app/terms-of-service.md` is published at [https://7x24.org/my-app/terms-of-service/](https://7x24.org/my-app/terms-of-service/)
+
+Add another agreement in the same folder when the app needs it, such as `eula.md` or `cookie-policy.md`. Public addresses leave off `.md`.
+
+## Add an app
+
+1. Fork [https://github.com/7x24-org/7x24.org](https://github.com/7x24-org/7x24.org).
+2. Create a folder named after the app.
+3. Add the agreement files in that folder. Copy `_template/privacy-policy.md` and `_template/terms-of-service.md` when you want a starting point. The `_template` folder is not published.
+4. Open a pull request.
+
+Each file needs this header so GitHub Pages renders it:
+
+```yaml
+---
+layout: page
+title: Privacy Policy
+---
+```
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the submission rules.
